@@ -3,40 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Personal site</title>
-  <meta name="description" content="A simple one-page personal website with editable details.">
+  <title>Dave</title>
+  <meta name="description" content="A simple one-page personal website.">
   <link rel="stylesheet" href="styles.css">
   <script src="content.js"></script>
   <script src="app.js" defer></script>
 </head>
 <body>
   <main class="sheet">
-    <div class="sheet-bar">
-      <button class="editor-toggle" id="editor-toggle" type="button" aria-controls="editor" aria-expanded="false">
-        Fill in your details
-      </button>
-    </div>
     <div id="site">
       <noscript>
         <p>This page needs JavaScript to show your details.</p>
       </noscript>
     </div>
   </main>
-
-  <aside class="editor" id="editor" aria-label="Fill in your details" hidden>
-    <div class="editor-head">
-      <div>
-        <h2>Fill in your details</h2>
-        <p class="editor-hint">Type here and the page updates as you go.</p>
-      </div>
-      <button class="icon-button" id="editor-close" type="button" aria-label="Close details panel">Close</button>
-    </div>
-    <form id="editor-form" class="editor-form" autocomplete="off" novalidate></form>
-    <div class="editor-actions">
-      <button id="download-content" type="button" class="button-primary">Download content.js</button>
-      <button id="reset-content" type="button" class="button-quiet">Reset to sample content</button>
-      <p class="editor-status" id="editor-status" role="status" aria-live="polite"></p>
-    </div>
-  </aside>
 </body>
 </html>

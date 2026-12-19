@@ -3,35 +3,34 @@
 **The idea:** a one-page personal profile for a student or early-career developer.
 It answers four questions a visitor has in a few seconds: who you are, what you
 build, what you work with, and how to reach you. There is no backend and no build
-step: three plain files and one content file.
+step: plain static files and one content file.
+
+The published page is **read-only**: visitors cannot edit it from a browser.
+All text comes from `content.js`, so changes are made in the repository, never on
+the live page.
 
 ## Files
 
 | File | What it does |
 | --- | --- |
-| `index.html` | The page shell and the "Fill in your details" panel. |
+| `index.html` | The page shell. |
 | `styles.css` | Layout, typography and light/dark colours. |
 | `content.js` | **Your inputs to fill** — name, role, tagline, about, skills, projects, links. |
-| `app.js` | Renders `content.js` on the page and powers the panel. |
+| `app.js` | Renders `content.js` on the page. |
 | `fonts/` | Bundled Space Grotesk font files (no external requests). |
 
 ## Fill it in
 
-**In the browser:** open the page, choose **Fill in your details**, and type into
-the inputs. The page updates while you type and the panel's input labels are your
-checklist:
+Edit the values in `content.js` directly and save the file. This list is your
+checklist of what `content.js` holds:
 
 - Basics: name, role or headline, short tagline, about you
-- Skills: comma-separated list
+- Skills: list of skill names
 - Projects: title, description, tags, link (add or remove as many as you like)
 - Contact links: email, GitHub URL, LinkedIn URL
 
-Changes are kept in the browser where you made them. To publish them, choose
-**Download content.js** and replace `site/content.js` in this repository with the
-downloaded file.
-
-**In the file:** edit the values in `content.js` directly. Clear any field to hide
-it from the page; empty sections stay hidden. Keep links as full `https://` URLs.
+Clear any field to hide it from the page; empty sections stay hidden. Keep links
+as full `https://` URLs.
 
 ## Sections
 

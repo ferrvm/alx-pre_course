@@ -1,14 +1,14 @@
 /*
  * Your personal site content.
  *
- * Edit the values below directly in this file, or open the page,
- * choose "Fill in your details", type into the inputs and download
- * the generated content.js to replace this file.
+ * Edit the values below directly in this file and save it in the repository.
+ * The published page only shows what is written here: it cannot be changed
+ * from a browser.
  *
  * Empty text is hidden automatically: clear a field to leave it off the page.
  */
 window.SITE_CONTENT = {
-  name: "Alex Rivera",
+  name: "Dave",
   role: "ALX student and aspiring full-stack engineer",
   tagline: "I build small, useful things for the web and share what I learn along the way.",
   about:
