@@ -1,0 +1,45 @@
+/* SPDX-License-Identifier: MIT · Copyright (c) 2026 TaoDX · PeakMind web-design kit */
+/* motion-kit.css: gehört zu motion-kit.js. Versteckt wird nur, wenn das Skript läuft (.mk). */
+.mk [data-reveal] {
+  opacity: 0;
+  transform: translate3d(0, 28px, 0);
+  transition: opacity .7s cubic-bezier(.2, .7, .2, 1), transform .8s cubic-bezier(.2, .7, .2, 1);
+  will-change: opacity, transform;
+}
+.mk [data-reveal="fade"] { transform: none; }
+.mk [data-reveal="scale"] { transform: scale(.94); }
+.mk [data-reveal="left"] { transform: translate3d(-36px, 0, 0); }
+.mk [data-reveal="right"] { transform: translate3d(36px, 0, 0); }
+.mk [data-reveal].is-in { opacity: 1; transform: none; }
+
+.mk [data-split] .mk-word {
+  display: inline-block;
+  opacity: 0;
+  transform: translate3d(0, .6em, 0);
+  transition: opacity .6s ease, transform .7s cubic-bezier(.2, .7, .2, 1);
+  transition-delay: calc(var(--mk-i, 0) * 70ms);
+}
+.mk [data-split].is-in .mk-word { opacity: 1; transform: none; }
+
+[data-count] { font-variant-numeric: tabular-nums; }
+
+[data-marquee] { overflow: hidden; white-space: nowrap; }
+.mk-marquee-track { display: inline-flex; gap: 3rem; animation: mk-marquee linear infinite; }
+[data-marquee]:hover .mk-marquee-track { animation-play-state: paused; }
+@keyframes mk-marquee { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(-50%, 0, 0); } }
+
+[data-tilt] { transition: transform .25s ease; transform-style: preserve-3d; }
+
+[data-scroll-progress] {
+  position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 100;
+  transform-origin: 0 50%; transform: scaleX(0);
+}
+
+[data-parallax] { will-change: transform; }
+
+/* Ohne Bewegung: alles sichtbar und still. */
+@media (prefers-reduced-motion: reduce) {
+  .mk [data-reveal], .mk [data-split] .mk-word { opacity: 1 !important; transform: none !important; transition: none !important; }
+  .mk-marquee-track { animation: none !important; }
+  [data-parallax] { transform: none !important; }
+}
